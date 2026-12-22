@@ -1,0 +1,153 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" width="800" height="800">
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="42%" r="68%">
+      <stop offset="0%" stop-color="#f7f6f2" />
+      <stop offset="100%" stop-color="#ebe9e2" />
+    </radialGradient>
+    <radialGradient id="shadow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#1e1d1a" stop-opacity="0.22" />
+      <stop offset="65%" stop-color="#1e1d1a" stop-opacity="0.06" />
+      <stop offset="100%" stop-color="#1e1d1a" stop-opacity="0" />
+    </radialGradient>
+    <linearGradient id="topFace" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#9ca0a6" />
+      <stop offset="45%" stop-color="#7c8087" />
+      <stop offset="100%" stop-color="#5d6167" />
+    </linearGradient>
+    <linearGradient id="frontFace" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#4b4e54" />
+      <stop offset="50%" stop-color="#3c3f44" />
+      <stop offset="100%" stop-color="#2c2e32" />
+    </linearGradient>
+    <linearGradient id="sideFace" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#696d73" />
+      <stop offset="100%" stop-color="#44474c" />
+    </linearGradient>
+    <linearGradient id="cable" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#56595e" />
+      <stop offset="100%" stop-color="#2f3136" />
+    </linearGradient>
+    <linearGradient id="plugBody" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#8b8f95" />
+      <stop offset="100%" stop-color="#585b61" />
+    </linearGradient>
+    <filter id="softBlur" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="12" />
+    </filter>
+  </defs>
+
+  <!-- Seamless studio backdrop -->
+  <rect width="800" height="800" fill="url(#bg)" />
+
+  <!-- Grounded soft contact shadow -->
+  <ellipse cx="420" cy="510" rx="235" ry="52" fill="url(#shadow)" filter="url(#softBlur)" />
+  <ellipse cx="220" cy="548" rx="70" ry="18" fill="url(#shadow)" filter="url(#softBlur)" />
+
+  <!-- Braided USB-C cable -->
+  <path
+    d="M 278 408 C 228 422, 198 446, 206 476 C 213 501, 240 508, 224 532"
+    fill="none"
+    stroke="url(#cable)"
+    stroke-width="14"
+    stroke-linecap="round"
+  />
+  <path
+    d="M 278 408 C 228 422, 198 446, 206 476 C 213 501, 240 508, 224 532"
+    fill="none"
+    stroke="#787b82"
+    stroke-width="12"
+    stroke-dasharray="4 9"
+    stroke-linecap="round"
+    opacity="0.45"
+  />
+
+  <!-- USB-C plug connector -->
+  <g transform="translate(184, 520) rotate(26)">
+    <rect x="0" y="6" width="52" height="24" rx="6" fill="url(#plugBody)" stroke="#3e4045" stroke-width="1" />
+    <rect x="-18" y="11" width="20" height="14" rx="3" fill="#c7cbd0" stroke="#7d8188" stroke-width="1" />
+    <rect x="10" y="9" width="34" height="5" rx="2.5" fill="#d0d3d8" opacity="0.3" />
+  </g>
+
+  <!-- Main anodized aluminum 8-in-1 hub body (isometric perspective) -->
+  <g>
+    <!-- Strain relief collar -->
+    <path d="M 268 398 L 288 391 L 296 413 L 275 420 Z" fill="#2d2f33" />
+
+    <!-- Top bevel face -->
+    <path
+      d="M 276 382
+         L 516 286
+         Q 538 278, 558 286
+         L 614 312
+         Q 630 320, 616 334
+         L 372 442
+         Q 352 450, 334 441
+         L 276 412
+         Q 260 398, 276 382 Z"
+      fill="url(#topFace)"
+    />
+
+    <!-- Subtle top highlight sheen -->
+    <path
+      d="M 294 388 L 520 296 Q 534 290, 548 296 L 566 304 L 318 408 Z"
+      fill="#ffffff"
+      opacity="0.16"
+    />
+
+    <!-- Front angled edge with ports -->
+    <path
+      d="M 334 441
+         Q 352 450, 372 442
+         L 616 334
+         L 622 330
+         L 622 368
+         Q 622 378, 608 385
+         L 368 492
+         Q 350 499, 334 491 Z"
+      fill="url(#frontFace)"
+    />
+
+    <!-- Left front corner bevel -->
+    <path
+      d="M 268 402
+         Q 268 408, 276 412
+         L 334 441
+         L 334 491
+         L 274 459
+         Q 268 455, 268 446 Z"
+      fill="url(#sideFace)"
+    />
+
+    <!-- Tiny white status LED dot -->
+    <circle cx="348" cy="408" r="3.5" fill="#f7f6f2" opacity="0.92" />
+    <circle cx="348" cy="408" r="7" fill="#ffffff" opacity="0.22" />
+
+    <!-- Crisp precision ports along front face -->
+    <g transform="translate(382, 434) skewY(-24)">
+      <!-- USB-C PD -->
+      <rect x="0" y="10" width="22" height="10" rx="5" fill="#17181a" stroke="#5f6369" stroke-width="1.2" />
+      <rect x="4" y="14" width="14" height="2" rx="1" fill="#8f949c" />
+
+      <!-- USB-C Data -->
+      <rect x="30" y="10" width="22" height="10" rx="5" fill="#17181a" stroke="#5f6369" stroke-width="1.2" />
+      <rect x="34" y="14" width="14" height="2" rx="1" fill="#8f949c" />
+
+      <!-- USB-A 1 -->
+      <rect x="64" y="6" width="38" height="17" rx="2" fill="#17181a" stroke="#5f6369" stroke-width="1.2" />
+      <rect x="68" y="9" width="30" height="5" rx="1" fill="#2a5d9e" opacity="0.85" />
+
+      <!-- USB-A 2 -->
+      <rect x="112" y="6" width="38" height="17" rx="2" fill="#17181a" stroke="#5f6369" stroke-width="1.2" />
+      <rect x="116" y="9" width="30" height="5" rx="1" fill="#2a5d9e" opacity="0.85" />
+
+      <!-- SD Slot -->
+      <rect x="162" y="11" width="34" height="7" rx="2" fill="#141517" stroke="#5f6369" stroke-width="1.2" />
+
+      <!-- microSD Slot -->
+      <rect x="206" y="12" width="18" height="5" rx="1.5" fill="#141517" stroke="#5f6369" stroke-width="1.2" />
+    </g>
+
+    <!-- HDMI edge hint -->
+    <polygon points="292,433 318,446 318,461 292,448" fill="#1b1c1f" stroke="#5e6268" stroke-width="1.2" />
+  </g>
+</svg>
